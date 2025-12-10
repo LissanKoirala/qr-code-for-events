@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//KCL Physics Societies//Christmas Social//EN
+CALSCALE:GREGORIAN
+METHOD:REQUEST
+BEGIN:VEVENT
+UID:christmas-social-20251212@kcl-physics
+DTSTAMP:20251210T180036
+DTSTART:20251212T181500
+DTEND:20251212T213000
+SUMMARY:Christmas Social - KCL Physics Societies
+DESCRIPTION:Join us for the Christmas Social hosted by all the KCL Physics societies. Don't forget to wear your Christmas jumper!
+LOCATION:MB2.2 (Macadam Building), King's College London
+ORGANIZER;CN=KCL Physics Societies:MAILTO:kclspacesociety@outlook.com
+STATUS:CONFIRMED
+SEQUENCE:0
+BEGIN:VALARM
+TRIGGER:-PT1H
+ACTION:DISPLAY
+DESCRIPTION:Reminder: Christmas Social starts in 1 hour!
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,22 @@
+Email Template for Mail Merge (Plain Text Version)
+====================================================
+
+Copy this into your Outlook mail merge email (use plain text mode):
+
+---
+
+Hello <<Name>>,
+
+Thanks for signing up to the 2025 Physics Christmas Social Event on Friday 12th December 6:15-9:30pm at MB2.2 (Macadam Building)! This is an email confirmation of your sign-up and please show this at the door to one of our committee members when you arrive.
+
+Your QR code: <<QR_Code_URL>>
+
+Have a happy festive season and see you this Friday! 🥳🙌
+
+---
+
+Note: In Outlook Mail Merge:
+- Insert merge fields: <<Name>>, <<QR_Code_URL>>
+- Recipients can click the QR code link to view/download their QR code
+- Make sure your Flask server is running so the QR codes are accessible
+

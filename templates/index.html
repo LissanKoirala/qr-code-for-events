@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>QR Code Door Entry System</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+    <script src="https://cdn.jsdelivr.net/npm/html5-qrcode@2.3.8/html5-qrcode.min.js"></script>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>🎄 Christmas Social Event</h1>
+            <p class="subtitle">QR Code Check-In System</p>
+        </header>
+
+        <div class="main-content">
+            <!-- Scanner Section -->
+            <div class="scanner-section">
+                <div class="card">
+                    <h2>Scan QR Code</h2>
+                    <div id="qr-reader" class="qr-reader"></div>
+                    <div id="scan-result" class="scan-result">
+                        <div id="status-indicator" class="status-indicator"></div>
+                        <div id="status-message" class="status-message"></div>
+                        <div id="participant-info" class="participant-info"></div>
+                    </div>
+                    <button id="start-scanner" class="btn btn-primary">Start Scanner</button>
+                    <button id="stop-scanner" class="btn btn-secondary" style="display: none;">Stop Scanner</button>
+                </div>
+            </div>
+
+            <!-- Stats Section -->
+            <div class="stats-section">
+                <div class="card">
+                    <h2>Event Statistics</h2>
+                    <div class="stats-grid">
+                        <div class="stat-item">
+                            <div class="stat-value" id="total-participants">0</div>
+                            <div class="stat-label">Total Participants</div>
+                        </div>
+                        <div class="stat-item">
+                            <div class="stat-value checked-in" id="checked-in-count">0</div>
+                            <div class="stat-label">Checked In</div>
+                        </div>
+                        <div class="stat-item">
+                            <div class="stat-value not-checked-in" id="not-checked-in-count">0</div>
+                            <div class="stat-label">Not Checked In</div>
+                        </div>
+                        <div class="stat-item">
+                            <div class="stat-value" id="check-in-percentage">0%</div>
+                            <div class="stat-label">Check-In Rate</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Participants List -->
+            <div class="participants-section">
+                <div class="card">
+                    <div class="card-header">
+                        <h2>Participants List</h2>
+                        <button id="refresh-list" class="btn btn-small">Refresh</button>
+                    </div>
+                    <div class="search-container">
+                        <input type="text" id="search-participants" class="search-input" placeholder="Search by name or email...">
+                        <span class="search-icon">🔍</span>
+                    </div>
+                    <div class="participants-list" id="participants-list">
+                        <div class="loading">Loading participants...</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="{{ url_for('static', filename='js/app.js') }}"></script>
+</body>
+</html>
+
