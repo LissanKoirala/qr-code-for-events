@@ -15,7 +15,7 @@ from pathlib import Path
 from PIL import Image, ImageDraw, ImageFont
 
 # Configuration
-EXCEL_FILE = "Christmas Social hosted by all the KCL Physics societies🎄(1-52).xlsx"
+EXCEL_FILE = "registrations.xlsx"
 QR_CODES_DIR = "qr_codes"
 PARTICIPANTS_DB = "participants_db.json"
 

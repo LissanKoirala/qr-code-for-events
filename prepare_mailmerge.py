@@ -16,7 +16,7 @@ ICS_FILE = "christmas_social_event.ics"  # Calendar file (create with create_eve
 #   - Local testing: "http://localhost:5001"
 #   - Public IP: "http://123.456.789.0:5001"
 #   - Domain: "https://yourdomain.com"
-FLASK_SERVER_URL = "http://localhost:5001"  # Update this!
+FLASK_SERVER_URL = "https://kcl.lissan.dev"  # Update this!
 
 def prepare_mailmerge_csv(only_new=False):
     """Generate CSV file ready for Outlook mail merge
