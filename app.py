@@ -31,7 +31,7 @@ def save_participants_db(db):
     with open(PARTICIPANTS_DB, 'w') as f:
         json.dump(db, f, indent=2)
 
-@app.route('/')
+@app.route('/super-secret')
 def index():
     """Serve the main page"""
     return render_template('index.html')
