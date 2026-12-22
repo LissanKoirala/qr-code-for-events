@@ -12,6 +12,9 @@ ENV/
 # Generated files
 qr_codes/
 participants_db.json
+mailmerge_recipients.csv
+zoho_tokens.json
+email_previews/
 *.xlsx
 
 # Environment variables
